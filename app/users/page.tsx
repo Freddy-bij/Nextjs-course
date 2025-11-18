@@ -26,8 +26,8 @@ const UsersPage = async () => {
         </thead>
         <tbody>
              {users.map(user => (
-          <tr key={user.id}>{user.name}
-           <td>{user.name}</td>
+          <tr key={user.id}>
+          <td>{user.name}</td>
           <td>{user.email}</td>
           </tr>
         ))}
